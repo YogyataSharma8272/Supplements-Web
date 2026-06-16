@@ -180,7 +180,7 @@ export default function Footer() {
           </p>
           <div style={{ display: 'flex', gap: '24px' }}>
             {['Privacy Policy', 'Terms of Service', 'Cookie Policy'].map((item, i) => (
-              <a key={i} href="#" style={{ color: 'var(--muted)', fontSize: '12px', transition: 'color 0.2s' }}
+              <a key={i} href="/" style={{ color: 'var(--muted)', fontSize: '12px', transition: 'color 0.2s' }}
                 onMouseEnter={e => e.currentTarget.style.color = 'var(--accent)'}
                 onMouseLeave={e => e.currentTarget.style.color = 'var(--muted)'}
               >{item}</a>

@@ -1,12 +1,11 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ShoppingCart, Star, SlidersHorizontal, X } from 'lucide-react';
+import { ShoppingCart, Star} from 'lucide-react';
 import { products, categories } from '../data/products';
 
 export default function Shop() {
   const [activeCategory, setActiveCategory] = useState('all');
   const [sortBy, setSortBy] = useState('featured');
-  const [filterOpen, setFilterOpen] = useState(false);
   const [minPrice, setMinPrice] = useState('');
   const [maxPrice, setMaxPrice] = useState('');
 
